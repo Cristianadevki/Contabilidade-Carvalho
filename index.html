@@ -46,7 +46,7 @@
       background-attachment: fixed;
 
       margin: 0;
-      padding: 40px 20px;
+      padding: 40px 20px 0;
 
       text-shadow: 1px 2px 5px rgba(0, 0, 0, 1);
     }
@@ -91,23 +91,6 @@
       text-shadow: 1px 2px 5px #000000;
     }
 
-    /* Identificação profissional */
-    .badge {
-      display: block;
-      width: fit-content;
-      max-width: 100%;
-      background: transparent;
-      color: #E8D5A5;
-      padding: 7px 17px;
-      border: 1px solid #E8D5A5;
-      border-radius: 30px;
-      font-size: 0.95em;
-      font-weight: 700;
-      margin: 0 auto;
-      text-align: center;
-      text-shadow: 1px 2px 4px #000000;
-    }
-
     /* Conteúdo principal */
     main {
       max-width: 620px;
@@ -140,21 +123,6 @@
       text-shadow: 1px 2px 5px #000000;
     }
 
-    /* Apresentação profissional */
-    .sobre-regina {
-      text-align: left;
-      margin: 30px 0;
-    }
-
-    .sobre-regina p {
-      font-family: 'Lato', sans-serif;
-      color: #F5F5F5;
-      font-weight: 600;
-      line-height: 1.85;
-      margin-bottom: 16px;
-      text-shadow: 1px 2px 5px #000000;
-    }
-
     /* Serviços com Bootstrap */
     .lista-servicos {
       max-width: 100%;
@@ -178,31 +146,12 @@
       margin-right: 10px;
     }
 
-    /* Links */
-    a {
-      color: #E8D5A5;
-      font-weight: 800;
-      text-decoration: underline;
-      text-underline-offset: 3px;
-      text-shadow: 1px 2px 4px #000000;
-      overflow-wrap: anywhere;
-    }
-
-    a:hover {
-      color: #FFFFFF;
-    }
-
-    /* Botão de contato */
-    .cta-container {
-      text-align: left;
-      margin-top: 30px;
-    }
-
+    /* Botão WhatsApp */
     .btn-whatsapp {
       background: #25d366;
       color: #FFFFFF;
       text-decoration: none;
-      padding: 15px 30px;
+      padding: 13px 24px;
       border-radius: 50px;
       font-weight: 700;
       display: inline-block;
@@ -220,34 +169,14 @@
       outline-offset: 4px;
     }
 
-    /* Experiência profissional */
-    .experiencia-container {
-      width: 100%;
-      text-align: center;
-      margin-top: 35px;
-      margin-bottom: 35px;
-    }
-
-    .experiencia {
-      display: inline-block;
-      color: #E8D5A5;
-      border: 1px solid #E8D5A5;
-      padding: 8px 18px;
-      border-radius: 30px;
-      font-family: 'Lato', sans-serif;
-      font-size: 0.95em;
-      font-weight: 700;
-      text-shadow: 1px 2px 4px #000000;
-    }
-
     /* Rodapé azul */
     .rodape {
       width: 100%;
+      max-width: 100%;
       margin-top: 50px;
-      padding: 35px 30px 15px;
+      padding: 35px 40px 15px;
       background-color: #123B5D;
       color: #FFFFFF;
-      border-radius: 10px;
       text-shadow: none;
     }
 
@@ -255,7 +184,7 @@
       color: #E8D5A5;
       font-family: 'Playfair Display', serif;
       font-size: 1.3em;
-      margin-bottom: 15px;
+      margin-bottom: 18px;
       text-shadow: none;
     }
 
@@ -266,22 +195,40 @@
       text-align: left;
       text-shadow: none;
       line-height: 1.8;
+      margin-bottom: 12px;
+      overflow-wrap: anywhere;
     }
 
     .rodape a {
       color: #E8D5A5;
+      font-weight: 700;
       text-shadow: none;
+      overflow-wrap: anywhere;
     }
 
     .rodape a:hover {
       color: #FFFFFF;
     }
 
+    .rodape .btn-whatsapp {
+      text-decoration: none;
+      margin-top: 8px;
+    }
+
+    /* Identificação profissional centralizada */
+    .rodape-crc {
+      text-align: center;
+      color: #E8D5A5;
+      font-weight: 700;
+      margin-top: 30px;
+      margin-bottom: 20px;
+    }
+
+    /* Direitos autorais */
     .rodape-direitos {
       border-top: 1px solid rgba(255, 255, 255, 0.3);
-      margin-top: 25px;
       padding-top: 15px;
-      text-align: center;
+      margin-top: 20px;
     }
 
     .rodape-direitos p {
@@ -294,7 +241,7 @@
     @media (max-width: 900px) {
 
       body {
-        padding: 25px 15px;
+        padding: 25px 15px 0;
       }
 
       .container {
@@ -312,7 +259,7 @@
     @media (max-width: 600px) {
 
       body {
-        padding: 15px 10px;
+        padding: 15px 10px 0;
         background-attachment: scroll;
       }
 
@@ -345,43 +292,9 @@
         text-align: center;
       }
 
-      .sobre-regina {
-        text-align: left;
-      }
-
-      .sobre-regina p {
-        font-size: 0.95em;
-      }
-
       .lista-servicos .list-group-item {
         font-size: 0.9em;
         padding: 10px 12px;
-      }
-
-      #contato p {
-        overflow-wrap: anywhere;
-      }
-
-      .cta-container {
-        text-align: center;
-      }
-
-      .btn-whatsapp {
-        display: block;
-        width: 100%;
-        max-width: 320px;
-        margin: 0 auto;
-        text-align: center;
-        padding: 14px 18px;
-      }
-
-      .experiencia {
-        font-size: 0.85em;
-      }
-
-      .badge {
-        font-size: 0.85em;
-        padding: 8px 12px;
       }
 
       .rodape {
@@ -395,6 +308,10 @@
 
       .rodape p {
         font-size: 0.88em;
+      }
+
+      .rodape-crc {
+        font-size: 0.9em;
       }
 
     }
@@ -422,6 +339,7 @@
 
 <body>
 
+  <!-- Conteúdo principal -->
   <div class="container">
 
     <header>
@@ -434,47 +352,23 @@
         Experiência e orientação para cuidar da sua vida financeira e empresarial.
       </p>
 
-      <div class="experiencia-container">
-        <span class="experiencia">
+      <p class="text-center">
+        <span style="
+          display: inline-block;
+          color: #E8D5A5;
+          border: 1px solid #E8D5A5;
+          padding: 8px 18px;
+          border-radius: 30px;
+          font-size: 0.95em;
+          font-weight: 700;
+        ">
           Mais de 14 anos de experiência
         </span>
-      </div>
+      </p>
 
     </header>
 
     <main>
-
-      <!-- Sobre Regina -->
-      <section class="sobre-regina" id="biografia">
-
-        <h2>Sobre mim</h2>
-
-        <p>
-          Sou Regina Carvalho, contadora, tenho 39 anos e sou
-          formada em Ciências Contábeis, com MBA em Gestão
-          Estratégica de Negócios.
-        </p>
-
-        <p>
-          Atuo há mais de 14 anos na área contábil, oferecendo
-          serviços de contabilidade e assessoria para MEIs,
-          empresas e pessoas físicas.
-        </p>
-
-        <p>
-          Meu trabalho é pautado na responsabilidade, na
-          experiência e no compromisso de oferecer orientação
-          contábil de qualidade, proporcionando aos meus clientes
-          mais segurança e tranquilidade na gestão de suas obrigações.
-        </p>
-
-        <p>
-          Realizo meus atendimentos de forma on-line,
-          diretamente do meu escritório, oferecendo praticidade
-          e comodidade aos clientes.
-        </p>
-
-      </section>
 
       <!-- Serviços -->
       <section id="servicos">
@@ -507,10 +401,19 @@
 
       </section>
 
-      <!-- Contato -->
-      <section id="contato">
+    </main>
 
-        <h2>Contato</h2>
+  </div>
+
+  <!-- Rodapé de largura total -->
+  <footer class="rodape">
+
+    <div class="row g-4">
+
+      <!-- Contato: lado esquerdo -->
+      <div class="col-12 col-md-6">
+
+        <h3>Contato</h3>
 
         <p>
           ✉️ E-mail:
@@ -535,116 +438,66 @@
           </a>
         </p>
 
-        <div class="cta-container">
-
-          <a
-            href="https://wa.me/5531992888947"
-            class="btn-whatsapp"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Falar pelo WhatsApp
-          </a>
-
-        </div>
-
-      </section>
-
-    </main>
-
-    <!-- Identificação profissional -->
-    <div class="experiencia-container">
-
-      <span class="badge">
-        Contadora | CRC-MG nº 109049/O
-      </span>
-
-    </div>
-
-    <!-- Rodapé -->
-    <footer class="rodape">
-
-      <div class="row g-4">
-
-        <!-- Sobre mim -->
-        <div class="col-12 col-md-6">
-
-          <h3>Sobre mim</h3>
-
-          <p>
-            Sou Regina Carvalho, contadora, tenho 39 anos e sou
-            formada em Ciências Contábeis, com MBA em Gestão
-            Estratégica de Negócios.
-          </p>
-
-          <p>
-            Atuo há mais de 14 anos na área contábil, oferecendo
-            serviços de contabilidade e assessoria para MEIs,
-            empresas e pessoas físicas.
-          </p>
-
-          <p>
-            Meu trabalho é pautado na responsabilidade, na
-            experiência e no compromisso de oferecer orientação
-            contábil de qualidade, proporcionando aos meus clientes
-            mais segurança e tranquilidade na gestão de suas obrigações.
-          </p>
-
-          <p>
-            Realizo meus atendimentos de forma on-line,
-            diretamente do meu escritório, oferecendo praticidade
-            e comodidade aos clientes.
-          </p>
-
-        </div>
-
-        <!-- Contato -->
-        <div class="col-12 col-md-6">
-
-          <h3>Entre em contato</h3>
-
-          <p>
-            E-mail:
-            <a href="mailto:contabilidadereginacarvalho@gmail.com">
-              contabilidadereginacarvalho@gmail.com
-            </a>
-          </p>
-
-          <p>
-            WhatsApp:
-            <a href="https://wa.me/5531992888947"
-               target="_blank"
-               rel="noopener noreferrer">
-              (31) 99288-8947
-            </a>
-          </p>
-
-          <p>
-            Instagram:
-            <a href="https://www.instagram.com/contabilidadecarvalhoregina2015/"
-               target="_blank"
-               rel="noopener noreferrer">
-              @contabilidadecarvalhoregina2015
-            </a>
-          </p>
-
-        </div>
+        <a
+          href="https://wa.me/5531992888947"
+          class="btn-whatsapp"
+          target="_blank"
+          rel="noopener noreferrer">
+          Falar pelo WhatsApp
+        </a>
 
       </div>
 
-      <!-- Direitos autorais -->
-      <div class="rodape-direitos">
+      <!-- Sobre mim: lado direito -->
+      <div class="col-12 col-md-6">
+
+        <h3>Sobre mim</h3>
 
         <p>
-          &copy; 2026 Regina Carvalho dos Santos.
-          Todos os direitos reservados.
+          Sou Regina Carvalho, contadora, tenho 39 anos e sou
+          formada em Ciências Contábeis, com MBA em Gestão
+          Estratégica de Negócios.
+        </p>
+
+        <p>
+          Atuo há mais de 14 anos na área contábil, oferecendo
+          serviços de contabilidade e assessoria para MEIs,
+          empresas e pessoas físicas.
+        </p>
+
+        <p>
+          Meu trabalho é pautado na responsabilidade, na
+          experiência e no compromisso de oferecer orientação
+          contábil de qualidade, proporcionando aos meus clientes
+          mais segurança e tranquilidade na gestão de suas obrigações.
+        </p>
+
+        <p>
+          Realizo meus atendimentos de forma on-line,
+          diretamente do meu escritório, oferecendo praticidade
+          e comodidade aos clientes.
         </p>
 
       </div>
 
-    </footer>
+    </div>
 
-  </div>
+    <!-- CRC centralizado -->
+    <div class="rodape-crc">
+      Contadora | CRC-MG nº 109049/O
+    </div>
+
+    <!-- Direitos autorais centralizados -->
+    <div class="rodape-direitos">
+
+      <p>
+        &copy; 2026 Regina Carvalho dos Santos.
+        Todos os direitos reservados.
+      </p>
+
+    </div>
+
+  </footer>
 
 </body>
 </html>
