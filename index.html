@@ -3,501 +3,450 @@
 <html lang="pt-BR">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="description" content="Regina Carvalho dos Santos, contadora com mais de 14 anos de experiência. Conheça seus serviços contábeis.">
+    <meta name="description" content="Regina Carvalho dos Santos, contadora com mais de 14 anos de experiência. Conheça seus serviços contábeis.">
 
-  <title>Regina Carvalho | Contabilidade</title>
+    <title>Regina Carvalho | Contabilidade</title>
 
-  <!-- Bootstrap -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <!-- Fontes -->
-  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
-  <style>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    /* Configurações gerais */
-    * {
-      box-sizing: border-box;
-    }
+    <style>
 
-    html {
-      scroll-behavior: smooth;
-    }
+        /* CONFIGURAÇÕES GERAIS */
 
-    body {
-      font-family: 'Lato', sans-serif;
-      font-weight: 600;
-      line-height: 1.7;
-      color: #F5F5F5;
+        * {
+            box-sizing: border-box;
+        }
 
-      background-image:
-        linear-gradient(
-          rgba(0, 0, 0, 0.38),
-          rgba(0, 0, 0, 0.38)
-        ),
-        url("./escritorio.png");
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
 
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
-      background-attachment: fixed;
+            display: flex;
+            flex-direction: column;
 
-      margin: 0;
-      padding: 40px 20px 0;
+            font-family: 'Lato', sans-serif;
+            color: #ffffff;
 
-      text-shadow: 1px 2px 5px rgba(0, 0, 0, 1);
-    }
+            background-image:
+                linear-gradient(rgba(0, 0, 0, 0.68), rgba(0, 0, 0, 0.78)),
+                url("./escritorio.png");
 
-    /* Área principal */
-    .container {
-      max-width: 1100px;
-      width: 100%;
-      background: transparent;
-      margin: 0 auto;
-      padding: 40px 20px;
-      box-shadow: none;
-    }
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
 
-    /* Cabeçalho */
-    header {
-      max-width: 620px;
-      margin-left: 0;
-      margin-right: auto;
-      text-align: left;
-      border-bottom: 1px solid rgba(232, 213, 165, 0.8);
-      padding-bottom: 25px;
-      margin-bottom: 30px;
-    }
+        /* CONTEÚDO PRINCIPAL */
 
-    h1 {
-      color: #FFFFFF;
-      margin: 0;
-      font-size: 2.3em;
-      font-weight: 800;
-      font-family: 'Playfair Display', serif;
-      text-align: center;
-      text-shadow: 2px 3px 7px #000000;
-    }
+        .conteudo {
+            width: 100%;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            flex: 1;
+        }
 
-    .subtitle {
-      color: #F5F5F5;
-      font-weight: 700;
-      font-size: 1.05em;
-      margin: 18px 0;
-      text-align: left;
-      text-shadow: 1px 2px 5px #000000;
-    }
+        header {
+            text-align: center;
+            margin-bottom: 45px;
+        }
 
-    /* Conteúdo principal */
-    main {
-      max-width: 620px;
-      margin-left: 0;
-      margin-right: auto;
-      text-align: left;
-    }
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
 
-    /* Seções */
-    section {
-      margin-bottom: 38px;
-    }
+        .subtitulo {
+            max-width: 750px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            line-height: 1.7;
+        }
 
-    h2 {
-      color: #FFFFFF;
-      font-size: 1.7em;
-      font-weight: 800;
-      border-left: 4px solid #E8D5A5;
-      padding-left: 15px;
-      margin-bottom: 20px;
-      font-family: 'Playfair Display', serif;
-      text-shadow: 2px 2px 6px #000000;
-    }
+        .selo {
+            display: inline-block;
+            margin-top: 22px;
+            padding: 9px 20px;
 
-    p {
-      color: #F5F5F5;
-      font-weight: 600;
-      margin-top: 0;
-      line-height: 1.85;
-      text-shadow: 1px 2px 5px #000000;
-    }
+            color: #E8D5A5;
+            border: 1px solid #E8D5A5;
+            border-radius: 30px;
 
-    /* Serviços com Bootstrap */
-    .lista-servicos {
-      max-width: 100%;
-    }
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+        }
 
-    .lista-servicos .list-group-item {
-      background: rgba(255, 255, 255, 0.10);
-      color: #FFFFFF;
-      border: 1px solid rgba(232, 213, 165, 0.7);
-      padding: 13px 18px;
-      font-weight: 700;
-      margin-bottom: 9px;
-      border-radius: 8px;
-      text-shadow: 1px 2px 4px #000000;
-    }
+        /* SERVIÇOS */
 
-    .lista-servicos .list-group-item::before {
-      content: "✓";
-      color: #E8D5A5;
-      font-weight: 800;
-      margin-right: 10px;
-    }
+        .secao-servicos {
+            max-width: 750px;
+            margin: 0 auto 50px;
+        }
 
-    /* Botão WhatsApp */
-    .btn-whatsapp {
-      background: #25d366;
-      color: #FFFFFF;
-      text-decoration: none;
-      padding: 13px 24px;
-      border-radius: 50px;
-      font-weight: 700;
-      display: inline-block;
-      transition: background 0.3s ease;
-      text-shadow: none;
-    }
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 25px;
+        }
 
-    .btn-whatsapp:hover {
-      background: #1ebe57;
-      color: #FFFFFF;
-    }
+        .lista-servicos {
+            gap: 12px;
+        }
 
-    .btn-whatsapp:focus-visible {
-      outline: 3px solid #FFFFFF;
-      outline-offset: 4px;
-    }
+        .lista-servicos .list-group-item {
+            position: relative;
 
-    /* Rodapé azul */
-    .rodape {
-      width: 100%;
-      max-width: 100%;
-      margin-top: 50px;
-      padding: 35px 40px 15px;
-      background-color: #123B5D;
-      color: #FFFFFF;
-      text-shadow: none;
-    }
+            padding: 15px 18px 15px 48px;
 
-    .rodape h3 {
-      color: #E8D5A5;
-      font-family: 'Playfair Display', serif;
-      font-size: 1.3em;
-      margin-bottom: 18px;
-      text-shadow: none;
-    }
+            color: #ffffff;
+            background: rgba(0, 0, 0, 0.48);
 
-    .rodape p {
-      color: #FFFFFF;
-      font-size: 0.92em;
-      font-weight: 400;
-      text-align: left;
-      text-shadow: none;
-      line-height: 1.8;
-      margin-bottom: 12px;
-      overflow-wrap: anywhere;
-    }
+            border: 1px solid rgba(232, 213, 165, 0.55);
+            border-radius: 8px;
 
-    .rodape a {
-      color: #E8D5A5;
-      font-weight: 700;
-      text-shadow: none;
-      overflow-wrap: anywhere;
-    }
+            font-size: 1rem;
+        }
 
-    .rodape a:hover {
-      color: #FFFFFF;
-    }
+        .lista-servicos .list-group-item::before {
+            content: "✓";
 
-    .rodape .btn-whatsapp {
-      text-decoration: none;
-      margin-top: 8px;
-    }
+            position: absolute;
+            left: 18px;
 
-    /* Identificação profissional centralizada */
-    .rodape-crc {
-      text-align: center;
-      color: #E8D5A5;
-      font-weight: 700;
-      margin-top: 30px;
-      margin-bottom: 20px;
-    }
+            color: #E8D5A5;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
 
-    /* Direitos autorais */
-    .rodape-direitos {
-      border-top: 1px solid rgba(255, 255, 255, 0.3);
-      padding-top: 15px;
-      margin-top: 20px;
-    }
+        /* RODAPÉ */
 
-    .rodape-direitos p {
-      text-align: center;
-      font-size: 0.85em;
-      margin-bottom: 0;
-    }
+        .rodape {
+            width: 100%;
+            max-width: 100%;
 
-    /* Tablets e telas intermediárias */
-    @media (max-width: 900px) {
+            padding: 40px 0 18px;
 
-      body {
-        padding: 25px 15px 0;
-      }
+            background-color: #102B46;
+            color: #ffffff;
+        }
 
-      .container {
-        padding: 30px 15px;
-      }
+        .rodape h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: #E8D5A5;
+            margin-bottom: 20px;
+        }
 
-      header,
-      main {
-        max-width: 100%;
-      }
+        .rodape p {
+            font-size: 0.95rem;
+            line-height: 1.7;
+            margin-bottom: 12px;
+            overflow-wrap: anywhere;
+        }
 
-    }
+        .rodape a {
+            color: #E8D5A5;
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
 
-    /* Celulares */
-    @media (max-width: 600px) {
+        .rodape a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
 
-      body {
-        padding: 15px 10px 0;
-        background-attachment: scroll;
-      }
+        .botao-whatsapp {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 20px;
 
-      .container {
-        padding: 20px 8px;
-      }
+            color: #102B46 !important;
+            background-color: #E8D5A5;
 
-      header,
-      main {
-        width: 100%;
-        max-width: 100%;
-      }
+            border-radius: 5px;
+            font-weight: bold;
+        }
 
-      header {
-        text-align: center;
-        padding-bottom: 20px;
-      }
+        .botao-whatsapp:hover {
+            background-color: #ffffff;
+            text-decoration: none !important;
+        }
 
-      h1 {
-        font-size: 1.8em;
-      }
+        .biografia p {
+            text-align: justify;
+        }
 
-      h2 {
-        font-size: 1.4em;
-        padding-left: 10px;
-      }
+        .registro {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
 
-      .subtitle {
-        font-size: 0.95em;
-        text-align: center;
-      }
+            border-top: 1px solid rgba(232, 213, 165, 0.35);
 
-      .lista-servicos .list-group-item {
-        font-size: 0.9em;
-        padding: 10px 12px;
-      }
+            color: #E8D5A5;
+            font-weight: bold;
+        }
 
-      .rodape {
-        padding: 25px 18px 15px;
-        margin-top: 35px;
-      }
+        .copyright {
+            text-align: center;
+            margin-top: 15px;
+            margin-bottom: 0;
 
-      .rodape h3 {
-        font-size: 1.2em;
-      }
+            font-size: 0.85rem !important;
+            color: #d5dce3;
+        }
 
-      .rodape p {
-        font-size: 0.88em;
-      }
+        /* TABLETS */
 
-      .rodape-crc {
-        font-size: 0.9em;
-      }
+        @media (max-width: 900px) {
 
-    }
+            .conteudo {
+                padding: 35px 25px;
+            }
 
-    /* Celulares muito estreitos */
-    @media (max-width: 360px) {
+            h1 {
+                font-size: 2.5rem;
+            }
 
-      h1 {
-        font-size: 1.6em;
-      }
+        }
 
-      h2 {
-        font-size: 1.25em;
-      }
+        /* CELULARES */
 
-      .container {
-        padding-left: 5px;
-        padding-right: 5px;
-      }
+        @media (max-width: 767.98px) {
 
-    }
+            body {
+                background-attachment: scroll;
+            }
 
-  </style>
+            .conteudo {
+                padding: 30px 18px;
+            }
+
+            header {
+                margin-bottom: 35px;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            .subtitulo {
+                font-size: 1rem;
+            }
+
+            h2 {
+                font-size: 1.7rem;
+            }
+
+            .rodape {
+                padding: 30px 0 18px;
+            }
+
+            .rodape h3 {
+                font-size: 1.35rem;
+            }
+
+            .biografia p {
+                text-align: left;
+            }
+
+        }
+
+        /* TELAS MUITO ESTREITAS */
+
+        @media (max-width: 360px) {
+
+            .conteudo {
+                padding: 25px 12px;
+            }
+
+            h1 {
+                font-size: 1.75rem;
+            }
+
+            .selo {
+                font-size: 0.85rem;
+                padding: 8px 14px;
+            }
+
+            .lista-servicos .list-group-item {
+                padding: 13px 12px 13px 38px;
+                font-size: 0.9rem;
+            }
+
+            .lista-servicos .list-group-item::before {
+                left: 13px;
+            }
+
+        }
+
+    </style>
 </head>
 
 <body>
 
-  <!-- Conteúdo principal -->
-  <div class="container">
+    <!-- CONTEÚDO PRINCIPAL -->
 
-    <header>
+    <main class="conteudo">
 
-      <h1>Regina Carvalho</h1>
+        <header>
 
-      <p class="subtitle">
-        Contabilidade e Assessoria Empresarial totalmente on-line.
-        Soluções contábeis para MEIs, empresas e pessoas físicas.
-        Experiência e orientação para cuidar da sua vida financeira e empresarial.
-      </p>
+            <h1>Regina Carvalho</h1>
 
-      <p class="text-center">
-        <span style="
-          display: inline-block;
-          color: #E8D5A5;
-          border: 1px solid #E8D5A5;
-          padding: 8px 18px;
-          border-radius: 30px;
-          font-size: 0.95em;
-          font-weight: 700;
-        ">
-          Mais de 14 anos de experiência
-        </span>
-      </p>
+            <p class="subtitulo">
+                Contabilidade e Assessoria Empresarial totalmente on-line.
+                Soluções contábeis para MEIs, empresas e pessoas físicas.
+                Experiência e orientação para cuidar da sua vida financeira e empresarial.
+            </p>
 
-    </header>
+            <span class="selo">
+                Mais de 14 anos de experiência
+            </span>
 
-    <main>
+        </header>
 
-      <!-- Serviços -->
-      <section id="servicos">
+        <!-- SERVIÇOS -->
 
-        <h2>Serviços contábeis</h2>
+        <section class="secao-servicos">
 
-        <ul class="list-group lista-servicos">
+            <h2>Serviços Contábeis</h2>
 
-          <li class="list-group-item">
-            Contabilidade para Simples Nacional e MEI
-          </li>
+            <ul class="list-group lista-servicos">
 
-          <li class="list-group-item">
-            Declaração de Imposto de Renda (IRPF)
-          </li>
+                <li class="list-group-item">
+                    Contabilidade para Simples Nacional e MEI
+                </li>
 
-          <li class="list-group-item">
-            Regularização e parcelamento de débitos MEI
-          </li>
+                <li class="list-group-item">
+                    Declaração de Imposto de Renda (IRPF)
+                </li>
 
-          <li class="list-group-item">
-            Orientação fiscal
-          </li>
+                <li class="list-group-item">
+                    Regularização e parcelamento de débitos MEI
+                </li>
 
-          <li class="list-group-item">
-            Assessoria para empresas
-          </li>
+                <li class="list-group-item">
+                    Orientação fiscal
+                </li>
 
-        </ul>
+                <li class="list-group-item">
+                    Assessoria para empresas
+                </li>
 
-      </section>
+            </ul>
+
+        </section>
 
     </main>
 
-  </div>
+    <!-- RODAPÉ -->
 
-  <!-- Rodapé de largura total -->
-  <footer class="rodape">
+    <footer class="rodape">
 
-    <div class="row g-4">
+        <div class="container-fluid px-4 px-md-5">
 
-      <!-- Contato: lado esquerdo -->
-      <div class="col-12 col-md-6">
+            <div class="row g-4">
 
-        <h3>Contato</h3>
+                <!-- CONTATO -->
 
-        <p>
-          ✉️ E-mail:
-          <a href="mailto:contabilidadereginacarvalho@gmail.com">
-            contabilidadereginacarvalho@gmail.com
-          </a>
-        </p>
+                <div class="col-12 col-md-6">
 
-        <p>
-          📞 Celular:
-          <a href="tel:+5531992888947">
-            (31) 99288-8947
-          </a>
-        </p>
+                    <h3>Contato</h3>
 
-        <p>
-          📷 Instagram:
-          <a href="https://www.instagram.com/contabilidadecarvalhoregina2015/"
-             target="_blank"
-             rel="noopener noreferrer">
-            @contabilidadecarvalhoregina2015
-          </a>
-        </p>
+                    <p>
+                        <strong>E-mail:</strong><br>
+                        <a href="mailto:contabilidadereginacarvalho@gmail.com">
+                            contabilidadereginacarvalho@gmail.com
+                        </a>
+                    </p>
 
-        <a
-          href="https://wa.me/5531992888947"
-          class="btn-whatsapp"
-          target="_blank"
-          rel="noopener noreferrer">
-          Falar pelo WhatsApp
-        </a>
+                    <p>
+                        <strong>Celular:</strong><br>
+                        <a href="tel:+5531992888947">
+                            (31) 99288-8947
+                        </a>
+                    </p>
 
-      </div>
+                    <p>
+                        <strong>Instagram:</strong><br>
+                        <a href="https://www.instagram.com/contabilidadecarvalhoregina2015/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            @contabilidadecarvalhoregina2015
+                        </a>
+                    </p>
 
-      <!-- Sobre mim: lado direito -->
-      <div class="col-12 col-md-6">
+                    <a class="botao-whatsapp"
+                       href="https://wa.me/5531992888947"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Fale pelo WhatsApp
+                    </a>
 
-        <h3>Sobre mim</h3>
+                </div>
 
-        <p>
-          Sou Regina Carvalho, contadora, tenho 39 anos e sou
-          formada em Ciências Contábeis, com MBA em Gestão
-          Estratégica de Negócios.
-        </p>
+                <!-- SOBRE MIM -->
 
-        <p>
-          Atuo há mais de 14 anos na área contábil, oferecendo
-          serviços de contabilidade e assessoria para MEIs,
-          empresas e pessoas físicas.
-        </p>
+                <div class="col-12 col-md-6 biografia">
 
-        <p>
-          Meu trabalho é pautado na responsabilidade, na
-          experiência e no compromisso de oferecer orientação
-          contábil de qualidade, proporcionando aos meus clientes
-          mais segurança e tranquilidade na gestão de suas obrigações.
-        </p>
+                    <h3>Sobre mim</h3>
 
-        <p>
-          Realizo meus atendimentos de forma on-line,
-          diretamente do meu escritório, oferecendo praticidade
-          e comodidade aos clientes.
-        </p>
+                    <p>
+                        Sou Regina Carvalho, contadora, tenho 39 anos e sou formada
+                        em Ciências Contábeis, com MBA em Gestão Estratégica de Negócios.
+                    </p>
 
-      </div>
+                    <p>
+                        Atuo há mais de 14 anos na área contábil, oferecendo serviços
+                        de contabilidade e assessoria para MEIs, empresas e pessoas físicas.
+                    </p>
 
-    </div>
+                    <p>
+                        Meu trabalho é pautado na responsabilidade, na experiência e
+                        no compromisso de oferecer orientação contábil de qualidade,
+                        proporcionando aos meus clientes mais segurança e tranquilidade
+                        na gestão de suas obrigações.
+                    </p>
 
-    <!-- CRC centralizado -->
-    <div class="rodape-crc">
-      Contadora | CRC-MG nº 109049/O
-    </div>
+                    <p>
+                        Realizo meus atendimentos de forma on-line, diretamente do meu
+                        escritório, oferecendo praticidade e comodidade aos clientes.
+                    </p>
 
-    <!-- Direitos autorais centralizados -->
-    <div class="rodape-direitos">
+                </div>
 
-      <p>
-        &copy; 2026 Regina Carvalho dos Santos.
-        Todos os direitos reservados.
-      </p>
+            </div>
 
-    </div>
+            <!-- REGISTRO PROFISSIONAL -->
 
-  </footer>
+            <div class="registro">
+                Contadora | CRC-MG nº 109049/O
+            </div>
+
+            <!-- DIREITOS AUTORAIS -->
+
+            <p class="copyright">
+                © 2026 Regina Carvalho dos Santos. Todos os direitos reservados.
+            </p>
+
+        </div>
+
+    </footer>
 
 </body>
 </html>
