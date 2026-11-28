@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -18,6 +17,10 @@
     /* Configurações gerais */
     * {
       box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
@@ -44,7 +47,7 @@
       text-shadow: 1px 2px 5px rgba(0, 0, 0, 1);
     }
 
-    /* Área principal transparente */
+    /* Área principal */
     .container {
       max-width: 1100px;
       width: 100%;
@@ -88,6 +91,7 @@
     .badge {
       display: block;
       width: fit-content;
+      max-width: 100%;
       background: transparent;
       color: #E8D5A5;
       padding: 7px 17px;
@@ -147,7 +151,7 @@
       text-shadow: 1px 2px 5px #000000;
     }
 
-    /* Serviços em botões sofisticados */
+    /* Serviços */
     .lista-servicos {
       display: flex;
       flex-wrap: wrap;
@@ -181,13 +185,14 @@
       transform: translateY(-2px);
     }
 
-    /* Links de contato */
+    /* Links */
     a {
       color: #E8D5A5;
       font-weight: 800;
       text-decoration: underline;
       text-underline-offset: 3px;
       text-shadow: 1px 2px 4px #000000;
+      overflow-wrap: anywhere;
     }
 
     a:hover {
@@ -222,7 +227,7 @@
       outline-offset: 4px;
     }
 
-    /* Destaque da experiência */
+    /* Experiência profissional */
     .experiencia-container {
       width: 100%;
       text-align: center;
@@ -242,7 +247,7 @@
       text-shadow: 1px 2px 4px #000000;
     }
 
-    /* Rodapé centralizado */
+    /* Rodapé */
     footer {
       width: 100%;
       text-align: center;
@@ -260,16 +265,15 @@
       text-shadow: 1px 2px 5px #000000;
     }
 
-    /* Adaptação para celulares */
-    @media (max-width: 600px) {
+    /* Tablets e telas intermediárias */
+    @media (max-width: 900px) {
 
       body {
-        padding: 20px 12px;
-        background-attachment: scroll;
+        padding: 25px 15px;
       }
 
       .container {
-        padding: 25px 10px;
+        padding: 30px 15px;
       }
 
       header,
@@ -277,29 +281,110 @@
         max-width: 100%;
       }
 
+    }
+
+    /* Celulares */
+    @media (max-width: 600px) {
+
+      body {
+        padding: 15px 10px;
+        background-attachment: scroll;
+      }
+
+      .container {
+        padding: 20px 8px;
+      }
+
+      header,
+      main {
+        width: 100%;
+        max-width: 100%;
+      }
+
+      header {
+        text-align: center;
+        padding-bottom: 20px;
+      }
+
       h1 {
         font-size: 1.8em;
       }
 
       h2 {
-        font-size: 1.45em;
+        font-size: 1.4em;
+        padding-left: 10px;
       }
 
       .subtitle {
-        font-size: 0.98em;
+        font-size: 0.95em;
+        text-align: center;
+      }
+
+      .sobre-regina {
+        text-align: left;
+      }
+
+      .sobre-regina p {
+        font-size: 0.95em;
       }
 
       .lista-servicos {
-        gap: 9px;
+        flex-direction: column;
+        gap: 10px;
       }
 
       .lista-servicos li {
+        width: 100%;
         font-size: 0.9em;
-        padding: 9px 13px;
+        padding: 10px 12px;
+      }
+
+      #contato p {
+        overflow-wrap: anywhere;
       }
 
       .cta-container {
-        text-align: left;
+        text-align: center;
+      }
+
+      .btn-whatsapp {
+        display: block;
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+        text-align: center;
+        padding: 14px 18px;
+      }
+
+      .experiencia {
+        font-size: 0.85em;
+      }
+
+      .badge {
+        font-size: 0.85em;
+        padding: 8px 12px;
+      }
+
+      footer {
+        font-size: 0.8em;
+      }
+
+    }
+
+    /* Celulares muito estreitos */
+    @media (max-width: 360px) {
+
+      h1 {
+        font-size: 1.6em;
+      }
+
+      h2 {
+        font-size: 1.25em;
+      }
+
+      .container {
+        padding-left: 5px;
+        padding-right: 5px;
       }
 
     }
@@ -311,7 +396,6 @@
 
   <div class="container">
 
-    <!-- Cabeçalho -->
     <header>
 
       <h1>Regina Carvalho</h1>
@@ -332,7 +416,6 @@
 
     <main>
 
-      <!-- Apresentação profissional -->
       <section class="sobre-regina" id="biografia">
 
         <h2>Sobre mim</h2>
@@ -364,7 +447,6 @@
 
       </section>
 
-      <!-- Serviços contábeis -->
       <section id="servicos">
 
         <h2>Serviços contábeis</h2>
@@ -379,7 +461,6 @@
 
       </section>
 
-      <!-- Contato -->
       <section id="contato">
 
         <h2>Contato</h2>
@@ -424,7 +505,6 @@
 
     </main>
 
-    <!-- Identificação profissional antes do rodapé -->
     <div class="experiencia-container">
 
       <span class="badge">
@@ -433,7 +513,6 @@
 
     </div>
 
-    <!-- Rodapé centralizado -->
     <footer>
 
       <p>
@@ -447,4 +526,3 @@
 
 </body>
 </html>
-
